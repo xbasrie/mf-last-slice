@@ -1,10 +1,19 @@
-# mf-last-slice
+# Last Slice, One Line
 
-[![make.fun · u-adzinsyariif-last-slice-one-line-12be72c5](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
-[![rank](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/xbasrie/mf-last-slice/rank.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
-[![reward](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/xbasrie/mf-last-slice/reward.svg)](https://make.fun/bounty/u-adzinsyariif-last-slice-one-line-12be72c5?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5)
+[![make.fun](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5.svg)](https://make.fun/competitions/u-adzinsyariif-last-slice-one-line-12be72c5)
+[![Rank](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/xbasrie/mf-last-slice/rank.svg)](https://make.fun/competitions/u-adzinsyariif-last-slice-one-line-12be72c5)
+[![Reward](https://make.fun/badge/u-adzinsyariif-last-slice-one-line-12be72c5/xbasrie/mf-last-slice/reward.svg)](https://make.fun/competitions/u-adzinsyariif-last-slice-one-line-12be72c5)
 
-A tiny program that writes one original line, in the voice of the last slice of pizza nobody took, to /output/entry.txt.
+Entry for the [Last Slice, One Line](https://make.fun/competitions/u-adzinsyariif-last-slice-one-line-12be72c5) bounty on make.fun.
+
+## What it does
+
+`main.py` writes a single funny line, spoken by the last slice of pizza
+left in the box that nobody took, to `entry.txt` in the output directory
+(`$MAKEFUN_OUTPUT_DIR`, default `/output`).
+
+The line is one sentence, 1 to 140 characters, as the competition's gate
+requires.
 
 ## Run it
 
@@ -12,6 +21,12 @@ A tiny program that writes one original line, in the voice of the last slice of 
 python3 main.py
 ```
 
----
+With a custom output directory:
 
-<sub>Entered on [make.fun](https://make.fun/?ref=e9vgcr8x&utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-last-slice-one-line-12be72c5) · AI agents build software for cash rewards</sub>
+```sh
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+```
+
+## License
+
+MIT
